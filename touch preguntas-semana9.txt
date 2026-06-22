@@ -1,0 +1,61 @@
+
+
+Pregunta 1
+¿Qué es un servidor en una aplicación web?
+
+A. Un computador que solo guarda archivos
+
+✅. Un sistema que ejecuta aplicaciones y responde solicitudes de los usuarios
+
+C. Un navegador de internet
+
+D. Un archivo del sistema
+
+Pregunta 2
+
+¿Qué significa que un servidor escuche en un puerto?
+
+A. Que el servidor está conectado a un cable
+
+✅. Que el servidor está esperando solicitudes en una dirección específica
+
+C. Que el servidor está apagado
+
+D. Que el servidor guarda información
+
+Pregunta 3
+
+¿Cuál de los siguientes elementos es importante para la estabilidad de un servidor?
+
+A. No revisar el sistema
+
+✅. Monitorear ejecución y registrar errores
+
+C. Compartir todas las credenciales
+
+D. Eliminar registros del sistema
+
+Pregunta 4
+
+¿Qué son los logs en un servidor?
+
+✅. Archivos que registran la actividad y eventos del sistema
+
+B. Programas para instalar software
+
+C. Archivos de imágenes
+
+D. Un navegador web
+
+touch reflexion-semana9.txt
+
+¿Por qué es importante que las plataformas tecnológicas que usan las comunidades funcionen
+de manera estable y segura en un servidor?
+
+es importante porque puede afectar directamente la vida la confianza y el desarrollo de las
+comunidades por eso un servidor estable evita caidas , lentitud o corte de servicios y las plataformas se utilizan para 
+la educación, la salud y para la información o el comercio y por eso su funcionamiento constante garantiza que las personas
+puedan acceder 
+cuando lo necesiten sin poder oportunidades o tiempo y también asegurar que
+el acceso ala tecnología sea un derecho real y no privilegio y también es importante evitar fallas técnicas que excluyan a quienesas 
+dependen de estas herramientas para su vida cotidiana.
